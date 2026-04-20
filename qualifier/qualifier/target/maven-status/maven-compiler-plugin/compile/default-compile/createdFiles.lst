@@ -1,0 +1,5 @@
+com\example\qualifier\model\WebhookRequest.class
+com\example\qualifier\model\WebhookResponse.class
+com\example\qualifier\StartupRunner.class
+com\example\qualifier\WebhookService.class
+com\example\qualifier\QualifierApplication.class
